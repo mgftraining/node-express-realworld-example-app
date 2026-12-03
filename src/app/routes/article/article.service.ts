@@ -559,6 +559,7 @@ export const deleteComment = async (id: number, userId: number) => {
   });
 };
 
+// Dogfood (Kodepact plan item 2): test change to check impact on connected services. Not for merge.
 export const favoriteArticle = async (slugPayload: string, id: number) => {
   const { _count, ...article } = await prisma.article.update({
     where: {
