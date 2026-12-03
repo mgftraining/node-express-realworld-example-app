@@ -559,6 +559,7 @@ export const deleteComment = async (id: number, userId: number) => {
   });
 };
 
+// Kodepact impact test: favoriting an article.
 export const favoriteArticle = async (slugPayload: string, id: number) => {
   const { _count, ...article } = await prisma.article.update({
     where: {
